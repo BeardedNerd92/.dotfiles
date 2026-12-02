@@ -14,6 +14,8 @@ set tabstop=2
 set shiftwidth=2
 set syntax
 
+autocmd VimEnter * if argc() == 0 | Explore | endif
+
 
 function! MyCompile()
   !gcc % -o %< && ./%<
